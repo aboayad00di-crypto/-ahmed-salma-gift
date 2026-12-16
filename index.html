@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#390914">
+<title>أحمد & سلمى | حكايتنا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#390914;--red:#72172b;--red2:#a52a42;--gold:#e7c477;--cream:#fff7e9;--muted:#e8d7c2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#792039 0,#390914 48%,#21070e 100%);color:var(--cream);font-family:Cairo,sans-serif;min-height:100vh;overflow-x:hidden}
+button,input{font:inherit}button{cursor:pointer}.screen{min-height:100svh;display:grid;place-items:center;padding:28px 16px;position:relative;overflow:hidden}.glow{position:absolute;width:260px;height:260px;border-radius:50%;background:#e7c47718;filter:blur(28px);pointer-events:none}.glow.one{top:5%;right:-100px}.glow.two{bottom:2%;left:-120px}
+.panel{width:min(100%,540px);text-align:center;position:relative;z-index:1}.eyebrow{color:var(--gold);letter-spacing:1px;font-size:.78rem}.title{font-family:Amiri,serif;font-size:clamp(2.1rem,9vw,3.7rem);line-height:1.25;margin:8px 0;color:#ffe7b2}.sub{color:var(--muted);line-height:2;margin:8px auto 22px}
+.envelope-wrap{width:min(78vw,310px);height:220px;margin:24px auto 18px;position:relative;filter:drop-shadow(0 20px 25px #12020888)}
+.envelope{position:absolute;inset:25px 0 0;background:linear-gradient(145deg,#d9a94e,#f1d38d 55%,#b77b2b);border-radius:8px;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49%,#9e682a 50%,transparent 51%),linear-gradient(-32deg,transparent 49%,#fff0c4 50%,transparent 51%);opacity:.85}
+.flap{position:absolute;z-index:3;left:0;right:0;top:0;height:125px;background:linear-gradient(145deg,#f6dfa5,#c38b39);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s ease}
+.letter-peek{position:absolute;z-index:1;left:8%;width:84%;height:150px;bottom:24px;background:#fff9eb;border-radius:5px;transition:transform 1s ease;box-shadow:0 2px 12px #3b170b44}
+.seal{position:absolute;z-index:4;top:82px;left:calc(50% - 25px);width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#e95a65,#8f1028 70%);color:#ffe6a7;border:2px solid #f5d18a;box-shadow:0 3px 8px #45101d66;transition:opacity .3s}
+.open .flap{transform:rotateX(180deg);z-index:0}.open .letter-peek{transform:translateY(-105px)}.open .seal{opacity:0}
+input{width:min(100%,320px);padding:13px 16px;border:1px solid #e7c47788;border-radius:14px;background:#fff8ed;color:#42101c;text-align:center;outline:none}
+.btn{border:1px solid #f3d895;background:linear-gradient(135deg,#f0d18a,#c18b3b);color:#3c0b17;padding:12px 24px;border-radius:999px;font-weight:800;box-shadow:0 8px 22px #16040a44;transition:transform .2s}.btn:active{transform:scale(.97)}.error{color:#ffc4c4;min-height:24px;font-size:.9rem}
+#gift{display:none;padding:48px 16px 30px}.section{width:min(100%,760px);margin:0 auto 55px}.section-title{font:700 clamp(2rem,7vw,2.8rem) Amiri,serif;color:#ffe3a0;text-align:center;margin:0 0 8px}.section-sub{text-align:center;color:var(--muted);margin:0 0 24px}
+.letter-card,.memory-card,.counter-card{background:linear-gradient(145deg,#fff8ec,#f2dfc4);color:#4b1720;border:1px solid #e7c477;border-radius:22px;padding:24px;box-shadow:0 18px 40px #16040a44}
+.letter-card{font:1.16rem/2.05 Amiri,serif;white-space:pre-line}.letter-card p{margin:0 0 14px}.goldline{height:1px;background:linear-gradient(90deg,transparent,#c18b3b,transparent);margin:18px 0}
+.counter-card{text-align:center}.counter{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:18px 0}.unit{min-width:72px;background:#4a101d;color:#ffe9bb;border-radius:14px;padding:12px 8px}.unit strong{display:block;font-size:1.55rem;color:#f2d18b}.unit span{font-size:.75rem;color:#ead7b9}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.photo{margin:0;background:#fff8ec;color:#481522;padding:9px 9px 13px;border-radius:15px;box-shadow:0 12px 28px #16040a55;transform:rotate(var(--tilt));}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:9px;display:block}.photo figcaption{text-align:center;font:1.1rem Amiri,serif;padding:9px 2px 0}.photo:first-child{grid-column:1/-1;width:min(82%,360px);justify-self:center}.photo:first-child img{aspect-ratio:4/5}
+.timeline{position:relative;max-width:600px;margin:auto}.event{background:#fff8ec;color:#4b1720;border-radius:16px;padding:16px 18px;margin:14px 0;border-right:4px solid #d2a34e;box-shadow:0 10px 25px #16040a33}.event small{color:#946329;font-weight:700}.event p{margin:6px 0 0;line-height:1.9}
+footer{text-align:center;padding:20px 0 55px;color:#f5dfb2}.footer-heart{font-size:1.8rem;color:#f1c96f}.audio{position:fixed;bottom:16px;left:16px;z-index:8;border:1px solid #f0d18a;background:#4b101d;color:#ffe9bb;border-radius:999px;padding:10px 15px;box-shadow:0 8px 25px #16040a66;display:none}.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.heart{position:absolute;bottom:-30px;color:#f2b6ba;opacity:.45;animation:rise linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.photo:first-child{grid-column:auto;width:auto}.photo:first-child img{aspect-ratio:4/5}.letter-card{padding:34px;font-size:1.3rem}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<section class="screen" id="lock">
+ <i class="glow one"></i><i class="glow two"></i>
+ <main class="panel">
+  <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+  <h1 class="title">إلى سلمى.. من أحمد ❤️</h1>
+  <p class="sub">فيه حاجة صغيرة مستنياكي جوّه الظرف ده..</p>
+  <div class="envelope-wrap" id="envelope">
+   <div class="letter-peek"></div><div class="envelope"></div><div class="flap"></div><div class="seal">♥</div>
+  </div>
+  <p class="sub">اكتبي كلمة السر عشان تفتحي هديتك</p>
+  <input id="password" type="password" placeholder="كلمة السر" autocomplete="off">
+  <div style="margin-top:14px"><button class="btn" id="openBtn">افتحي جوابك</button></div>
+  <div class="error" id="error" aria-live="polite"></div>
+ </main>
+</section>
+
+<main id="gift">
+ <section class="section" id="letter">
+  <div class="eyebrow" style="text-align:center">FROM AHMED, WITH LOVE</div>
+  <h2 class="section-title">رسالتي ليكي يا سلومتي ❤️</h2>
+  <p class="section-sub">كلام من قلبي.. زي ما هو</p>
+  <article class="letter-card" id="letterText"></article>
+ </section>
+
+ <section class="section">
+  <h2 class="section-title">حكايتنا بالصور</h2>
+  <p class="section-sub">ست صور.. وكل صورة ليها حكاية</p>
+  <div class="gallery" id="gallery"></div>
+ </section>
+
+ <section class="section">
+  <h2 class="section-title">بقالنا سوا</h2>
+  <p class="section-sub">من يوم 13 فبراير 2025، وكل ثانية ليها معنى ❤️</p>
+  <div class="counter-card">
+   <div class="counter" id="counter">
+    <div class="unit"><strong>0</strong><span>يوم</span></div><div class="unit"><strong>0</strong><span>ساعة</span></div><div class="unit"><strong>0</strong><span>دقيقة</span></div><div class="unit"><strong>0</strong><span>ثانية</span></div>
+   </div>
+   <div class="goldline"></div>
+   <p>من 13 / 02 / 2025 لحد النهارده.. ولسه الحكاية مكملة.</p>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2 class="section-title">محطة من حكايتنا</h2>
+  <div class="timeline">
+   <div class="event"><small>13 فبراير 2025</small><p><b>بداية ارتباطنا</b><br>ومن اليوم ده بدأت حكايتنا سوا.</p></div>
+   <div class="event"><small>20 أبريل 2025</small><p><b>أول مقابلة</b><br>اليوم اللي شوفتك فيه قدامي، ولمست إيدك أول لمسة.. ذكرى غالية عندي.</p></div>
+  </div>
+ </section>
+
+ <footer>
+  <div class="footer-heart">♥</div>
+  <h2 class="section-title">كل سنة وإنتِ معايا يا سلمى</h2>
+  <p>بداية سنة جديدة وإحنا سوا.. وإن شاء الله العمر كله.</p>
+  <p>من أحمد ❤️</p>
+  <button class="btn" id="again">Read it again</button>
+ </footer>
+</main>
+
+<button class="audio" id="audioBtn" aria-label="تشغيل أو إيقاف الموسيقى">♫ <span id="audioLabel">تشغيل الموسيقى</span></button>
+<audio id="music" src="music/song.mp3" loop preload="metadata"></audio>
+
+<script>
+const PASSWORD = "13/2/2025";
+const letterParagraphs = [
+`بدايه سنه جديد مع بعض وانشاء الله مع بعض العمر كله باذن الله
+انا بحبك اوي اوي اوي يسلومتي بموت فيكي كدهوو 😂♥🫠
+انتي اجمل انسانة انا شوفتها مفيش في جمالك ولا حلاوتك ولا ملامحك بحب ملامحك قوي برتاح قوي لما ابص في وشك كده وبموت في ضحكتك يلهوي الدنيا كلها بتضحك لما تضحكي`,
+`انا بحبك قوي وم بحب ولا هحب ولا حبيت حد قدك انا عمري منسا اي لحظه كانت بينا كل حياتنا من اول معرفنا بعض لحد الان زي شريط متسجل كده بكل تفاصيله في دماغي زعلنا وفرحنا وضحكنا وهزارنا ورخامتنا والايام الصعبه الي مرينا بيها
+وكل ما بفتكر تفاصيلنا بحس إني محظوظ إنك إنتِ بالذات اللي شاركتيني كل اللحظات دي.`,
+`انا لو قعدت اقول من هنا لبكره م هقدر اكفي او اوصف حبي ليكي انتي والله يتعملك تمثال بت ب100راجل كفايا وقوفك جنبي وقت الشده وسندتك ليا طول المدة دي وجدعنتك معايا ومعايا في الحزن قبل الفرح انا م عارف اقول اي ولا اي بجد م هقدر اوصف حبي ليكي ولو قعدت اقول من هنا لحد مالحروف تخلص هتخلص وانا برضو لسه م كفيت كلام عندك ولا فيكي
+وأنا مهما حصل بينا، عمري ما هعتبر وجودك في حياتي حاجة عادية، إنتِ من أحلى الحاجات اللي ربنا رزقني بيها.`,
+`بدايه سنه جديد واحنا سوا ودايما سوا باذن الله
+بموت فيكي يم مريومه ينهوي يناس🫠♥💍🫂`
+];
+const photos = [
+ ["images/01-first-meeting.webp","أول يوم شوفتك فيه.. 20 أبريل 2025 ❤️"],
+ ["images/02-rose-tickets.webp","وردة وتذاكر.. وذكرى حلوة"],
+ ["images/03-beige-blue.webp","تفاصيل بسيطة بحبها"],
+ ["images/04-forever-selfie.webp","it's a forever thing ❤️"],
+ ["images/05-pink-hijab.webp","من الصور اللي بحبها"],
+ ["images/06-blue-hoodie.webp","ضحكتنا اللي بحبها"]
+];
+const letter = document.getElementById("letterText");
+letterParagraphs.forEach(t=>{const p=document.createElement("p");p.textContent=t;letter.appendChild(p)});
+const gallery=document.getElementById("gallery");
+photos.forEach(([src,caption],i)=>{
+ const fig=document.createElement("figure");fig.className="photo";fig.style.setProperty("--tilt",`${i%2===0?-1.2:1.2}deg`);
+ const img=document.createElement("img");img.src=src;img.alt=`صورة ذكرى ${i+1}`;img.loading="lazy";img.onerror=()=>{fig.style.display="none"};
+ const cap=document.createElement("figcaption");cap.textContent=caption;fig.append(img,cap);gallery.appendChild(fig);
+});
+const lock=document.getElementById("lock"),gift=document.getElementById("gift"),envelope=document.getElementById("envelope");
+const pass=document.getElementById("password"),error=document.getElementById("error"),audio=document.getElementById("music"),audioBtn=document.getElementById("audioBtn"),audioLabel=document.getElementById("audioLabel");
+function openGift(){
+ if(pass.value.trim()!==PASSWORD){error.textContent="كلمة السر مش صحيحة، جربي تاني ❤️";return}
+ error.textContent="";envelope.classList.add("open");
+ setTimeout(()=>{lock.style.display="none";gift.style.display="block";audioBtn.style.display="block";window.scrollTo(0,0);audio.play().then(()=>audioLabel.textContent="إيقاف الموسيقى").catch(()=>audioLabel.textContent="تشغيل الموسيقى")},1050);
+}
+document.getElementById("openBtn").addEventListener("click",openGift);
+pass.addEventListener("keydown",e=>{if(e.key==="Enter")openGift()});
+audioBtn.addEventListener("click",()=>{if(audio.paused){audio.play().then(()=>audioLabel.textContent="إيقاف الموسيقى").catch(()=>audioLabel.textContent="تشغيل الموسيقى")}else{audio.pause();audioLabel.textContent="تشغيل الموسيقى"}});
+document.getElementById("again").addEventListener("click",()=>{audio.pause();audio.currentTime=0;gift.style.display="none";lock.style.display="grid";pass.value="";envelope.classList.remove("open");audioBtn.style.display="none";window.scrollTo(0,0)});
+function updateCounter(){
+ const start=new Date(2025,1,13,0,0,0),now=new Date();let ms=Math.max(0,now-start);
+ const days=Math.floor(ms/86400000);ms%=86400000;const hours=Math.floor(ms/3600000);ms%=3600000;const mins=Math.floor(ms/60000);ms%=60000;const secs=Math.floor(ms/1000);
+ document.getElementById("counter").innerHTML=[[days,"يوم"],[hours,"ساعة"],[mins,"دقيقة"],[secs,"ثانية"]].map(([n,l])=>`<div class="unit"><strong>${n}</strong><span>${l}</span></div>`).join("");
+}
+updateCounter();setInterval(updateCounter,1000);
+const hearts=document.getElementById("hearts");
+function heart(){const h=document.createElement("span");h.className="heart";h.textContent=["♥","♡","✦"][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+"%";h.style.fontSize=(12+Math.random()*18)+"px";h.style.animationDuration=(8+Math.random()*7)+"s";hearts.appendChild(h);setTimeout(()=>h.remove(),16000)}
+setInterval(heart,1100);
+</script>
+</body>
+</html>
